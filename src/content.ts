@@ -8,7 +8,7 @@ export const stops: Stop[] = [
     when: '',
     place: '',
     title: 'I’m Sai. I build software, then I try to break it.',
-    text: 'Bengaluru to Dublin, with a stop for each place I’ve worked or studied. Scroll to set off.',
+    text: 'Bengaluru to Dublin, with a stop for each place I’ve worked or studied.',
   },
   {
     label: 'GiftoLexia',

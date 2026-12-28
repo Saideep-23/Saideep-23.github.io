@@ -29,6 +29,10 @@ nav{padding-top:1.2rem;gap:1.2rem}.map button{font-size:0}.map .here button{font
 .stop.on>*{animation:rise .6s cubic-bezier(.2,.8,.2,1) backwards}.stop.on>*:nth-child(2){animation-delay:.07s}.stop.on>*:nth-child(3){animation-delay:.14s}
 @keyframes rise{from{opacity:0;transform:translateX(34px)}}
 @media(prefers-reduced-motion:reduce){.stop.on>*{animation:none}}
+.off{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:.7rem;margin-top:1.6rem;padding:.8rem 1.15rem;border-radius:8px;background:var(--coral);color:#10262f;font-weight:680;font-size:1.1rem}.off:hover{background:#ff8d68}.off:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.off svg{width:14px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;animation:nudge 1.5s ease-in-out infinite}.stop.on>.off{animation-delay:.24s}
+@keyframes nudge{50%{transform:translateY(5px)}}
+@media(prefers-reduced-motion:reduce){.off svg{animation:none}}
 .lost{min-height:100vh}.lost p{margin-top:1.2rem}
 .pass{display:flex;margin-top:clamp(2.2rem,4.5vw,4rem);max-width:66rem;color:#10262f;filter:drop-shadow(0 18px 26px #7a2a1240)}
 .trip-part,.stub{background:#fbfaf4;padding:clamp(1.4rem,2.8vw,2.6rem);--r:14px}

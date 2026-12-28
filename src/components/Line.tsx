@@ -58,6 +58,14 @@ export function Line() {
             )}
             {i === 0 ? <h1>{stop.title}</h1> : <h2>{stop.title}</h2>}
             <p>{stop.text}</p>
+            {i === 0 && (
+              <button className="off" onClick={() => go(1)}>
+                Scroll to set off
+                <svg viewBox="0 0 16 20" aria-hidden="true">
+                  <path d="M8 2v15M2 11l6 6 6-6" />
+                </svg>
+              </button>
+            )}
           </section>
         ))}
         <ol className="map" aria-label="Stops">
